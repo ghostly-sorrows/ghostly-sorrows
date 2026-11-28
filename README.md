@@ -18,9 +18,9 @@ $\color{#A89293}\text{cute chuds:}$
   <a href="https://github.com/opioiid">ko</a>
   <a href="https://github.com/bastetngeb">zj</a>
   <a href="https://github.com/dsm6">jamie</a>
+  <a href="https://github.com/0rmnff">jace</a>
 
 $\color{#83677a}\text{babas:}$
-  <a href="https://github.com/0rmnff">jace</a>
   <a href="https://github.com/YUFF1E">otsu</a>
   <a href="https://github.com/lovethreat">lex</a>
   <a href="https://github.com/italypasta">yuna</a>
