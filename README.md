@@ -16,7 +16,7 @@ $\color{#A89293}\text{ᨳ}$ $\color{#83677a}\text{𐔌՞}$ $\color{#ADC9B9}\text
 $\color{#A89293}\text{cute chuds:}$
   <a href="https://github.com/angxlpraize">nene</a>
   <a href="https://github.com/opioiid">ko</a>
-  <a href="https://github.com/bastetngeb">zj</a>
+  <a href="https://github.com/GORGEOUSGIRLGENIUS">zj</a>
   <a href="https://github.com/dsm6">jamie</a>
   <a href="https://github.com/Viinixxs">phoenix</a>
 
