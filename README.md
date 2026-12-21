@@ -22,10 +22,10 @@ $\color{#A89293}\text{cute chuds:}$
 
 $\color{#83677a}\text{babas:}$
   <a href="https://github.com/0rmnff">jace</a>
+  <a href="https://github.com/yaoiliker">raven</a>
   <a href="https://github.com/kazutorawr">bri</a>
   <a href="https://github.com/lovethreat">lex</a>
   <a href="https://github.com/italypasta">yuna</a>
-  <a href="https://github.com/yaoiliker">raven</a>
 
 $\color{#A89293}\text{more on my}$ $\color{#ADC9B9}\text{lovemail~~}$
   </details>
